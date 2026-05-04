@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAX</title>
+</head>
+<body>
+    <div style="display: grid; place-items: center;" id="app">
+        <h2 style="color: #030303; margin-bottom: 20px;">Buscar Usuario en Github con AJAX</h2>
+        <input style="width: 400px; border-radius: 10px; padding: 15px; background-color: skyblue; border-color: rgb(50, 170, 218);" type="text" id="username" placeholder="Usuario de Github">
+        <button style="background-color: darkorange; width: 300px; margin-top: 20px; padding: 15px; border-radius: 10px; color: #fff; cursor: pointer;" onclick="buscarUsuario()">Buscar</button>
+
+        <div id="resultado" style="margin-top: 20px; text-align: center;">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
